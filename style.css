@@ -1,0 +1,219 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+.navbar1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    width: 100%;
+    padding: 10px 30px;
+    box-shadow: 0 10px 15px rgba(25, 25, 25, 0.1);
+
+}
+
+.navbar-nav .nav-item .nav-link {
+    color: rgb(5, 5, 5);
+    transition: all 0.6s ease;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px;
+
+}
+
+.navbar-nav .nav-item .nav-link:hover {
+    background-color: rgba(255, 0, 0, 0.507);
+    font-size: 21px;
+}
+
+
+section .hero {
+    margin-top: 250px;
+}
+
+section .hero h1 {
+    font-size: 80px;
+    font-weight: bolder;
+    color: black;
+}
+
+section .hero .renk {
+    font-size: 30px;
+}
+
+section .hero .btn-primary {
+    font-size: 20px;
+    border-radius: 10px;
+    font-weight: bolder;
+    padding: 20px;
+    border: 1px solid;
+    color: rgb(255, 253, 253);
+    background-color: rgb(253, 89, 89);
+}
+
+section .hero .btn-primary:hover {
+    background-color: rgb(252, 4, 4);
+}
+
+.newarrive h2 {
+
+    font-size: 40px;
+    font-weight: bolder;
+    color: black;
+}
+
+.newarrive {
+    background-color: rgb(247, 244, 239);
+
+    box-sizing: border-box;
+}
+
+.newarrive :hover {
+    background-color: rgb(174, 173, 173);
+    transition: all 2s;
+}
+
+.newarrive h3 {
+
+    font-size: 30px;
+    font-weight: bold;
+
+}
+
+div lg-12 {
+
+    margin: 205px;
+}
+
+.gallery h2 {
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.gallery p {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.gallery-img {
+    margin-top: 10px;
+}
+
+.newarrive1 .card {
+    border-bottom: 1px solid rgb(253, 89, 89);
+    ;
+
+
+}
+
+.newarrive4 .choice1 {
+    display: flex;
+    justify-content: space-around;
+    margin right: 300px;
+
+
+    align-items: center;
+}
+
+.newarrive4 .choice1 h1 {
+    color: black;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+
+.btn-btn-1 {
+    background-color: rgb(253, 89, 89);
+    padding: 7px;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn-btn-1:hover {
+    background-color: rgb(252, 4, 4);
+}
+
+.service {
+    padding-bottom: 40px;
+}
+
+.service .container {
+    background-color: #ea0000;
+    padding: 10px 30px 0px 30px;
+}
+
+
+.service .container .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.service .container .row .column {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.service .container .row i {
+    font-size: 40px;
+    color: #ffff;
+    margin: 25px 0px;
+}
+
+.service .container .row h6 {
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 12px;
+    font-family: "Roboto", sans-serif;
+}
+
+.service .container .row p {
+    font-size: 16px;
+    color: #d3d1d1;
+    font-family: "Roboto", sans-serif;
+    line-height: 30px;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.card {
+    width: 100%;
+    height: 100%;
+    transition: all 0.5s ease-in-out;
+}
+
+.card :hover {
+    width: 105%;
+    height: 105%;
+    background-color: rgba(255, 0, 0, 0.507);
+
+}
+.text-center{
+    width: 100%;
+    color: #5d5c5c;
+    font-weight: bolder;
+    transition: all 0.5s ease-in-out;
+}
+.text-center .text-reset :hover {
+    width: 105%;
+  color: #fff;
+    background-color: rgb(0, 0, 0);
+
+}

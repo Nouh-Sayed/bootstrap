@@ -1,0 +1,99 @@
+[{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1ea"
+  },
+  "title": "Model S-11",
+  "description": "ساعة أنيقة بميناء أسود وحزام جلدي فاخر.",
+  "price": 50,
+  "image": "new_product1.png",
+  "category": "New Products",
+  "stock": 20
+},
+{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1eb"
+  },
+  "title": "Model S-12",
+  "description": "ساعة رياضية مقاومة للماء مع شاشة رقمية واضحة.",
+  "price": 55,
+  "image": "new_product2.png",
+  "category": "New Products",
+  "stock": 15
+},
+{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1ec"
+  },
+  "title": "Model S-13",
+  "description": "تصميم كلاسيكي مع عقارب مضيئة وسوار معدني.",
+  "price": 60,
+  "image": "new_product3.png",
+  "category": "New Products",
+  "stock": 30
+},
+{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1ed"
+  },
+  "title": "Model S-14",
+  "description": "ساعة جلدية أنيقة مع عقارب دقيقة عالية الجودة.",
+  "price": 50,
+  "image": "popular1.png",
+  "category": "Popular Items",
+  "stock": 12
+},
+{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1ee"
+  },
+  "title": "Model S-15",
+  "description": "ساعة متينة بتقنية مقاومة الخدش، تصميم عصري.",
+  "price": 55,
+  "image": "popular2.png",
+  "category": "Popular Items",
+  "stock": 25
+},
+{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1ef"
+  },
+  "title": "Model S-16",
+  "description": "ساعة رقمية متقدمة مع إشعارات ذكية.",
+  "price": 58,
+  "image": "popular3.png",
+  "category": "Popular Items",
+  "stock": 18
+},
+{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1f0"
+  },
+  "title": "Model S-17",
+  "description": "ساعة كلاسيكية مع سوار من الجلد الطبيعي.",
+  "price": 60,
+  "image": "popular4.png",
+  "category": "Popular Items",
+  "stock": 10
+},
+{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1f1"
+  },
+  "title": "Model S-18",
+  "description": "ساعة أنيقة مع ميناء أبيض وسوار معدني لامع.",
+  "price": 63,
+  "image": "popular5.png",
+  "category": "Popular Items",
+  "stock": 22
+},
+{
+  "_id": {
+    "$oid": "68360cf397d5ec17c82db1f2"
+  },
+  "title": "Model S-19",
+  "description": "ساعة رياضية متطورة مع ميزات متعددة وسوار من السيليكون.",
+  "price": 70,
+  "image": "popular6.png",
+  "category": "Popular Items",
+  "stock": 17
+}]

@@ -1,0 +1,75 @@
+
+[
+    {
+      "title": "Model S-11",
+      "description": "ساعة أنيقة بميناء أسود وحزام جلدي فاخر.",
+      "price": 50.00,
+      "image": "new_product1.png",
+      "category": "New Products",
+      "stock": 20
+    },
+    {
+      "title": "Model S-12",
+      "description": "ساعة رياضية مقاومة للماء مع شاشة رقمية واضحة.",
+      "price": 55.00,
+      "image": "new_product2.png",
+      "category": "New Products",
+      "stock": 15
+    },
+    {
+      "title": "Model S-13",
+      "description": "تصميم كلاسيكي مع عقارب مضيئة وسوار معدني.",
+      "price": 60.00,
+      "image": "new_product3.png",
+      "category": "New Products",
+      "stock": 30
+    },
+    {
+      "title": "Model S-14",
+      "description": "ساعة جلدية أنيقة مع عقارب دقيقة عالية الجودة.",
+      "price": 50.00,
+      "image": "popular1.png",
+      "category": "Popular Items",
+      "stock": 12
+    },
+    {
+      "title": "Model S-15",
+      "description": "ساعة متينة بتقنية مقاومة الخدش، تصميم عصري.",
+      "price": 55.00,
+      "image": "popular2.png",
+      "category": "Popular Items",
+      "stock": 25
+    },
+    {
+      "title": "Model S-16",
+      "description": "ساعة رقمية متقدمة مع إشعارات ذكية.",
+      "price": 58.00,
+      "image": "popular3.png",
+      "category": "Popular Items",
+      "stock": 18
+    },
+    {
+      "title": "Model S-17",
+      "description": "ساعة كلاسيكية مع سوار من الجلد الطبيعي.",
+      "price": 60.00,
+      "image": "popular4.png",
+      "category": "Popular Items",
+      "stock": 10
+    },
+    {
+      "title": "Model S-18",
+      "description": "ساعة أنيقة مع ميناء أبيض وسوار معدني لامع.",
+      "price": 63.00,
+      "image": "popular5.png",
+      "category": "Popular Items",
+      "stock": 22
+    },
+    {
+      "title": "Model S-19",
+      "description": "ساعة رياضية متطورة مع ميزات متعددة وسوار من السيليكون.",
+      "price": 70.00,
+      "image": "popular6.png",
+      "category": "Popular Items",
+      "stock": 17
+    }
+  ]
